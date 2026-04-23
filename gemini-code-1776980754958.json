@@ -1,0 +1,12 @@
+[
+  {
+    "id": "game-1",
+    "title": "Retro Racer",
+    "url": "https://example.com/game1-embed-url"
+  },
+  {
+    "id": "game-2",
+    "title": "Space Shooter",
+    "url": "https://example.com/game2-embed-url"
+  }
+]
